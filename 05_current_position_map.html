@@ -27,10 +27,14 @@
         center: {lat:38.348484, lng:140.839695},
         zoom:15, mapId:"DEMO_MAP_ID"
       });
+      const heart = document.createElement("div");
+      heart.textContent = "🩷";
+      heart.style.fontSize = "32px";
       marker = new google.maps.marker.AdvancedMarkerElement({
         map: map,
         position: {lat:38.348484, lng:140.839695},
-        title: "指定地点"
+        title: "指定地点",
+        content: heart
       });
     }
     function showError(e) {
